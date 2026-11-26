@@ -8,7 +8,7 @@ Trabalho de Econometria I — Maitê Parrela Botelho e Mirela Mota Tanajura (202
 2. Abra `Trabalho Econometria.Rproj` no RStudio (ou abra diretamente `Trabalho Econometria.R`).
 3. Execute o script inteiro (**Ctrl+Shift+Enter**).
 
-O script instala os pacotes que faltarem, lê as bases da pasta `Bases/` e grava as tabelas, a figura e a base final na pasta `Resultados/` (criada automaticamente). Não é preciso internet: as cópias do SINASC e do Censo já estão em `Bases/`.
+O script instala os pacotes que faltarem, lê as bases da pasta `Bases/` e grava as tabelas, a figura e a base final na pasta `Resultados/` (criada automaticamente).
 
 ## Estrutura
 
